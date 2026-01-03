@@ -1,0 +1,4 @@
+/* Minimal base styles to avoid 404 and allow small custom overrides */
+:root { --app-accent: #2563eb; }
+html, body, #root { height: 100%; }
+body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
